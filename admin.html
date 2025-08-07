@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Add New Product</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="header.css">
+</head>
+<body>
+    <div class="admin-container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h2>Dashboard</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active">My Sales</a>
+                <a href="#" class="nav-item">Catalog</a>
+                <div class="nav-submenu">
+                    <a href="admin.html" class="nav-subitem active">Products</a>
+                    <a href="#" class="nav-subitem">Categories</a>
+                    <a href="#" class="nav-subitem">Buy & Resell Listings</a>
+                    <a href="product_list.html" class="nav-subitem">Search Products</a>
+                </div>
+                <a href="#" class="nav-item">Discounts</a>
+                
+            </nav>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <div class="content-header">
+                <h1>Add New Product</h1>
+                <button class="btn-primary" id="save-product">Add New Product</button>
+            </div>
+
+            <div class="tabs">
+                <div class="tab active">General</div>
+                <div class="tab">Attributes</div>
+                <div class="tab">Options</div>
+                <div class="tab">Gallery</div>
+                <div class="tab">Files</div>
+                <div class="tab">Tax and Shipping</div>
+                <div class="tab">SEO</div>
+                <div class="tab">Related Products</div>
+            </div>
+
+            <div class="product-form-container">
+                <div class="form-left">
+                    <div class="image-upload">
+                        <div class="image-placeholder" id="image-preview">
+                            <div class="upload-icon">+</div>
+                        </div>
+                        <button type="button" class="add-image-btn" id="add-image">Add Image</button>
+                        <input type="file" id="image-input" accept="image/*" style="display: none;">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="product-name">Name</label>
+                        <input type="text" id="product-name" placeholder="New test product" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="product-sku">SKU</label>
+                        <input type="text" id="product-sku" placeholder="newtest">
+                        <small>Requires shipping or pickup</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="product-description">Description</label>
+                        <div class="editor-toolbar">
+                            <button type="button" class="editor-btn"><strong>B</strong></button>
+                            <button type="button" class="editor-btn"><em>I</em></button>
+                            <button type="button" class="editor-btn"><u>U</u></button>
+                            <button type="button" class="editor-btn">S</button>
+                            <button type="button" class="editor-btn">≡</button>
+                            <button type="button" class="editor-btn">⚭</button>
+                            <button type="button" class="editor-btn">○</button>
+                            <button type="button" class="editor-btn">□</button>
+                            <button type="button" class="editor-btn">A</button>
+                            <button type="button" class="editor-btn">⚡</button>
+                            <button type="button" class="editor-btn">≡</button>
+                            <button type="button" class="editor-btn">⋯</button>
+                            <button type="button" class="editor-btn">•</button>
+                            <button type="button" class="editor-btn">1.</button>
+                            <button type="button" class="editor-btn">⊞</button>
+                            <button type="button" class="editor-btn">⊟</button>
+                            <button type="button" class="editor-btn">⊡</button>
+                            <button type="button" class="editor-btn">&lt;/&gt;</button>
+                            <button type="button" class="editor-btn">⛶</button>
+                        </div>
+                        <textarea id="product-description" placeholder="This is the test description for the new test product."></textarea>
+                    </div>
+                </div>
+
+                <div class="form-right">
+                    <div class="price">
+
+                        <div class="form-group">
+                            <label for="product-price">Price</label>
+                            <div class="price-input">
+                                <span class="currency">₹</span>
+                                <input type="number" id="product-price" value="20.00" step="0.01" required>
+                            </div>
+                        </div>
+                    </div>
+                        
+                        <div class="form-group">
+                            <label>Availability</label>
+                            <select id="availability">
+                                <option value="enabled">Enabled</option>
+                                <option value="disabled">Disabled</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>In Stock (on + Manage)</label>
+                            <div class="stock-status">In Stock</div>
+                        </div>
+                    <div class="Discount hidden">
+                        <div class="form-group">
+                            <label for="product-discount">Discount</label>
+                            <div class="discount-input">
+                                <span class="currency">₹</span>
+                                <input type="number" id="product-discount" value="20.00" step="0.01">
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <button type="button" class="preview-btn">Preview product</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

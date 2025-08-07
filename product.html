@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOP.CO - Product Detail</title>
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Placeholder -->
+    <div id="header-placeholder">
+      <!-- Top Notification Bar -->
+      <div class="top-bar">
+        <div class="container">
+          Sign up and get 20% off to your first order.
+          <a href="#">Sign Up Now</a>
+        </div>
+      </div>
+
+      <!-- Navigation Header -->
+      <div class="container navbar">
+        <div class="navbar1">
+          <!-- Logo -->
+
+          <div class="display toggle-btn">
+            <img src="vector/toggle.png" alt="" />
+          </div>
+
+          <div class="logo">SHOP.CO</div>
+
+          <!-- Nav Links -->
+          <div class="nav-links hidden">
+            <div class="nav-item shop-with-icon">
+              <a class="links" href="#">Shop</a>
+              <!-- Down Arrow SVG -->
+              <svg
+                class="arrow-icon"
+                xmlns="http://www.w3.org/2000/svg"
+                width="12"
+                height="12"
+                fill="none"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M6 9l6 6 6-6"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <a class="links" href="#">On Sale</a>
+            <a class="links" href="#">New Arrivals</a>
+            <a class="links" href="#">Brands</a>
+          </div>
+
+          <!-- Right Icons & Search -->
+          <div class="nav-actions hidden">
+            <div class="input-text-container">
+              <img
+                class="search-icon img-icon"
+                src="vector/search-vector.png"
+                alt=""
+              />
+            </div>
+            <input
+              type="text"
+              placeholder="Search for products..."
+              class="search-input"
+            />
+          </div>
+          <div class="icon-container">
+            <img
+              src="vector/responsive search.png"
+              alt="Wishlist"
+              class="icon display"
+            />
+            <img src="vector/cart.png" alt="Wishlist" class="icon" />
+            <img src="vector/profile.png" alt="Cart" class="icon" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <span>Home</span> > <span>Shop</span> > <span>Men</span> > <span>T-shirts</span>
+        </div>
+    </div>
+
+    <!-- Product Detail -->
+    <div class="product-detail-container">
+        <div class="product-images">
+            <div class="thumbnail-images">
+                <img src="https://via.placeholder.com/100x100/8B4513/FFFFFF?text=T1" alt="Thumbnail 1" class="thumbnail active" data-main="https://via.placeholder.com/400x400/8B4513/FFFFFF?text=ONE+LIFE">
+                <img src="https://via.placeholder.com/100x100/8B4513/FFFFFF?text=T2" alt="Thumbnail 2" class="thumbnail" data-main="https://via.placeholder.com/400x400/8B4513/FFFFFF?text=BACK">
+                <img src="https://via.placeholder.com/100x100/8B4513/FFFFFF?text=T3" alt="Thumbnail 3" class="thumbnail" data-main="https://via.placeholder.com/400x400/8B4513/FFFFFF?text=SIDE">
+            </div>
+            <div class="main-image">
+                <img id="main-product-image" src="https://via.placeholder.com/400x400/8B4513/FFFFFF?text=ONE+LIFE" alt="Product Image">
+            </div>
+        </div>
+
+        <div class="product-info">
+            <h1 id="product-title">ONE LIFE GRAPHIC T-SHIRT</h1>
+            <div class="rating">
+                <div class="stars">
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star half">★</span>
+                </div>
+                <span class="rating-text">4.5/5</span>
+            </div>
+
+            <div class="price">
+                <span class="current-price" id="product-price">$260</span>
+                <span class="original-price">$300</span>
+                <span class="discount">-40%</span>
+            </div>
+
+            <p class="product-description" id="product-description">
+                This graphic t-shirt which is perfect for any occasion. Crafted from a soft and breathable fabric, it offers superior comfort and style.
+            </p>
+
+            <div class="product-options">
+                <div class="color-selection">
+                    <h4>Select Colors</h4>
+                    <div class="color-options">
+                        <div class="color-option brown selected" data-color="brown"></div>
+                        <div class="color-option green" data-color="green"></div>
+                        <div class="color-option navy" data-color="navy"></div>
+                    </div>
+                </div>
+
+                <div class="size-selection">
+                    <h4>Choose Size</h4>
+                    <div class="size-options">
+                        <button class="size-btn">Small</button>
+                        <button class="size-btn">Medium</button>
+                        <button class="size-btn selected">Large</button>
+                        <button class="size-btn">X-Large</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="purchase-section">
+                <div class="quantity-selector">
+                    <button class="qty-btn" id="decrease-qty">−</button>
+                    <span class="quantity" id="quantity">1</span>
+                    <button class="qty-btn" id="increase-qty">+</button>
+                </div>
+                <button class="add-to-cart-btn" id="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="header-loader.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

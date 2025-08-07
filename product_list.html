@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOP.CO - Casual</title>
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Placeholder -->
+    <div id="header-placeholder">
+      <!-- Top Notification Bar -->
+      <div class="top-bar">
+        <div class="container">
+          Sign up and get 20% off to your first order.
+          <a href="#">Sign Up Now</a>
+        </div>
+      </div>
+
+      <!-- Navigation Header -->
+      <div class="container navbar">
+        <div class="navbar1">
+          <!-- Logo -->
+
+          <div class="display toggle-btn">
+            <img src="vector/toggle.png" alt="" />
+          </div>
+
+          <div class="logo">SHOP.CO</div>
+
+          <!-- Nav Links -->
+          <div class="nav-links hidden">
+            <div class="nav-item shop-with-icon">
+              <a class="links" href="#">Shop</a>
+              <!-- Down Arrow SVG -->
+              <svg
+                class="arrow-icon"
+                xmlns="http://www.w3.org/2000/svg"
+                width="12"
+                height="12"
+                fill="none"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M6 9l6 6 6-6"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <a class="links" href="#">On Sale</a>
+            <a class="links" href="#">New Arrivals</a>
+            <a class="links" href="#">Brands</a>
+          </div>
+
+          <!-- Right Icons & Search -->
+          <div class="nav-actions hidden">
+            <div class="input-text-container">
+              <img
+                class="search-icon img-icon"
+                src="vector/search-vector.png"
+                alt=""
+              />
+            </div>
+            <input
+              type="text"
+              placeholder="Search for products..."
+              class="search-input"
+            />
+          </div>
+          <div class="icon-container">
+            <img
+              src="vector/responsive search.png"
+              alt="Wishlist"
+              class="icon display"
+            />
+            <img src="vector/cart.png" alt="Wishlist" class="icon" />
+            <img src="vector/profile.png" alt="Cart" class="icon" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <span>Home</span> > <span>Casual</span>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="shop-container">
+        <!-- Sidebar Filters -->
+        <aside class="filters-sidebar">
+            <div class="filter-header">
+                <h3>Filters</h3>
+                <button class="filter-toggle">⚙️</button>
+            </div>
+
+            <!-- Category Filter -->
+            <div class="filter-section">
+                <div class="filter-category">
+                    <span>T-shirts</span>
+                    <span class="arrow">></span>
+                </div>
+                <div class="filter-category">
+                    <span>Shorts</span>
+                    <span class="arrow">></span>
+                </div>
+                <div class="filter-category">
+                    <span>Shirts</span>
+                    <span class="arrow">></span>
+                </div>
+                <div class="filter-category">
+                    <span>Hoodie</span>
+                    <span class="arrow">></span>
+                </div>
+                <div class="filter-category">
+                    <span>Jeans</span>
+                    <span class="arrow">></span>
+                </div>
+            </div>
+
+            <!-- Price Filter -->
+            <div class="filter-section">
+                <h4>Price</h4>
+                <div class="price-range">
+                    <input type="range" min="50" max="200" value="50" class="price-slider">
+                    <div class="price-labels">
+                        <span>$50</span>
+                        <span>$200</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Colors Filter -->
+            <div class="filter-section">
+                <h4>Colors</h4>
+                <div class="color-options">
+                    <div class="color-option green"></div>
+                    <div class="color-option red"></div>
+                    <div class="color-option yellow"></div>
+                    <div class="color-option orange"></div>
+                    <div class="color-option blue"></div>
+                    <div class="color-option navy"></div>
+                    <div class="color-option purple"></div>
+                    <div class="color-option pink"></div>
+                    <div class="color-option black"></div>
+                </div>
+            </div>
+
+            <!-- Size Filter -->
+            <div class="filter-section">
+                <h4>Size</h4>
+                <div class="size-options">
+                    <button class="size-btn">XX-Small</button>
+                    <button class="size-btn">X-Small</button>
+                    <button class="size-btn">Small</button>
+                    <button class="size-btn">Medium</button>
+                    <button class="size-btn selected">Large</button>
+                    <button class="size-btn">X-Large</button>
+                    <button class="size-btn">XX-Large</button>
+                    <button class="size-btn">3X-Large</button>
+                    <button class="size-btn">4X-Large</button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Products Section -->
+        <main class="products-section">
+            <div class="products-header">
+                <h2>Casual</h2>
+                <div class="products-info">
+                    <span>Showing 1-10 of 100 Products</span>
+                    <div class="sort-by">
+                        <span>Sort by:</span>
+                        <select id="sort-select">
+                            <option value="popular">Most Popular</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="newest">Newest</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be loaded here by JavaScript -->
+            </div>
+        </main>
+    </div>
+
+    <script src="header-loader.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
