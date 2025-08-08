@@ -12,8 +12,8 @@ body {
     line-height: 1.6;
 }
 
-.hidden{
-    display: none;
+.hidden {
+    display: none !important;
 }
 
 .container {
@@ -377,7 +377,12 @@ body {
     text-decoration: none;
     font-size: 16px;
     transition: color 0.3s;
+    color: #ffff;
 }
+
+/*hover and active,link and visited*/
+
+
 
 .nav-item:hover {
     color: #000;
@@ -909,6 +914,11 @@ body {
     display: flex;
     gap: 15px;
     align-items: center;
+}
+
+/* Utility Classes */
+.hidden {
+    display: none !important;
 }
 
 .quantity-selector {

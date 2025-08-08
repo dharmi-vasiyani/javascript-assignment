@@ -1,0 +1,19 @@
+{
+  "name": "shop.co",
+  "version": "1.0.0",
+  "description": "This contains admin page, product-listing page and products page",
+  "main": "script.js",
+  "scripts": {
+    "start": "node script.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dharmi-vasiyani/javascript-assignment.git"
+  },
+  "author": "Dharmi",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dharmi-vasiyani/javascript-assignment/issues"
+  },
+  "homepage": "https://github.com/dharmi-vasiyani/javascript-assignment#readme"
+}
